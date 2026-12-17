@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>実家と空き家の相談室｜神奈川の実家・空き家の無料相談</title>
+<meta name="description" content="神奈川の実家・空き家のことを、荷物そのままで相談できます。売るか、貸すか、残すか。決める前に話せる相手です。初回20分の無料相談。">
+<meta property="og:title" content="実家と空き家の相談室｜神奈川の実家・空き家の無料相談">
+<meta property="og:description" content="神奈川の実家・空き家のことを、荷物そのままで相談できます。売るか、貸すか、残すか。決める前に話せる相手です。初回20分の無料相談。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/hero-pc.jpg">
+<link rel="preload" as="image" href="img/hero-sp.jpg" media="(max-width: 899px)">
+<link rel="preload" as="image" href="img/hero-pc.jpg" media="(min-width: 900px)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: 静かで誠実な相談窓口。売り込まない。50〜70代が読める文字の大きさ
+IDEA: モーテック（商船三井テクノトレード）のトップページの構図を下敷きに、U3の原稿と撮影写真で組む
+PICTURE: 全面の写真＋左下に重なる青い色面（最初の画面）、写真タイル、写真の帯、人物カード
+COLOUR/TYPE: 白と薄いグレー地、文字は紺黒、色面とボタンは深い青。和文は明朝、英字はGaramond
+LAYOUT: 中央の大きな英字見出し／左に英字＋罫線の小見出し、の2種類を交互に。写真は画面の端まで
+*/
+:root{color-scheme:light;--ink:#05173f;--body:#1f2a3a;--sub:#5d6878;--blue:#0a508e;--blue2:#083f71;--gray:#f2f4f6;--line:#dfe3e8;--dark:#212a37;--serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;--sans:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;--en:"EB Garamond","Adobe Garamond Pro",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--body);font:400 16px/2 var(--serif);overflow-x:clip;letter-spacing:.04em}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+.nw{display:inline-block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.sec{padding:64px 0}
+@media(min-width:900px){.wrap{padding:0 48px}.sec{padding:100px 0}}
+
+/* 見出し：中央の大きな英字 */
+.st{text-align:center;margin-bottom:32px}
+.st .en{display:block;font:400 clamp(38px,10vw,68px)/1.15 var(--en);color:var(--ink);letter-spacing:.03em}
+.st .ja{display:block;margin-top:6px;font-size:14px;color:var(--ink)}
+/* 見出し：左に英字＋罫線 */
+.sl{display:flex;align-items:center;gap:18px;margin-bottom:22px;color:var(--ink)}
+.sl .en{font:400 24px/1 var(--en);letter-spacing:.06em}
+.sl i{flex:1;height:1px;background:var(--line)}
+.sl .ja{font-size:13px}
+.h2{font:700 clamp(22px,5.4vw,30px)/1.75 var(--serif);color:var(--ink);letter-spacing:.06em;text-wrap:balance}
+
+/* ボタン */
+.btn{position:relative;display:flex;align-items:center;justify-content:center;min-height:62px;padding:12px 52px 12px 32px;width:100%;max-width:420px;background:var(--blue);color:#fff;text-decoration:none;font:600 17px/1.4 var(--serif);letter-spacing:.08em;border:0;border-radius:0;cursor:pointer;transition:background .25s}
+.btn::after{content:"";position:absolute;right:24px;top:50%;width:8px;height:8px;margin-top:-4px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
+.btn:hover{background:var(--blue2)}
+.btn.wh{background:#fff;color:var(--blue)}
+.btn.wh:hover{background:#e9eff6}
+.cta{margin-top:48px;text-align:center}
+.cta .btn{margin:0 auto}
+.cta-note{margin-bottom:12px;font:600 15px/1.6 var(--serif);color:var(--ink);letter-spacing:.06em}
+:focus-visible{outline:3px solid #7fb0e0;outline-offset:2px}
+
+/* ヘッダー */
+.hd{position:sticky;top:0;z-index:40;display:flex;align-items:stretch;justify-content:space-between;height:56px;background:#fff}
+.logo{display:flex;align-items:center;padding:0 20px;font:600 16px/1 var(--serif);letter-spacing:.1em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav{display:none}
+.hd-cta{display:flex;align-items:center;padding:0 18px;background:var(--blue);color:#fff;text-decoration:none;font:600 14px/1 var(--serif);letter-spacing:.08em;white-space:nowrap}
+.hd-cta:hover{background:var(--blue2)}
+@media(max-width:399px){.xs-hide{display:none}}
+@media(min-width:900px){
+ .hd{height:72px}
+ .logo{padding:0 36px;font-size:19px}
+ .nav{display:flex;align-items:center;gap:32px;margin-left:auto;padding-right:36px;font-size:14px;letter-spacing:.06em}
+ .nav a{text-decoration:none;color:var(--ink)}
+ .nav a:hover{color:var(--blue)}
+ .hd-cta{padding:0 36px;font-size:15px}
+}
+@media(min-width:900px) and (max-width:1180px){.nav{display:none}}
+
+/* ① 最初の画面 */
+.hero{position:relative}
+.hero-ph{position:relative;aspect-ratio:1000/797;overflow:hidden}
+.hero-ph>picture img{width:100%;height:100%;object-fit:cover;object-position:60% 55%}
+.hero-cap{position:absolute;right:0;top:0;background:#fff;color:var(--ink);font:600 11.5px/1.4 var(--serif);letter-spacing:0;padding:8px 12px;white-space:nowrap}
+.hero-box{position:relative;margin:-24px 28px 0 0;background:var(--blue);color:#fff;padding:22px 20px 24px}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.12em;line-height:1.4}
+.eyebrow::after{content:"";width:40px;height:1px;background:rgba(255,255,255,.6)}
+.hero h1{margin-top:8px;font:600 clamp(24px,6.6vw,40px)/1.5 var(--serif);letter-spacing:.06em}
+.hero-lead{margin-top:12px;font:600 14.5px/1.7 var(--serif);letter-spacing:.04em}
+.hero-sub{margin-top:10px;font-size:14.5px;line-height:1.85;color:#e8eef5}
+.hero .btn{margin-top:24px;max-width:none;padding:12px 40px 12px 18px;letter-spacing:.04em;font-size:16.5px}
+.pts{display:flex;flex-wrap:wrap;gap:8px 22px;padding:18px 24px 0;font:600 15px/1.6 var(--serif);color:var(--ink)}
+.pts li{display:flex;align-items:center;gap:8px}
+.pts li::before{content:"";width:6px;height:6px;background:var(--blue)}
+@media(min-width:900px){
+ .hero-ph{aspect-ratio:auto;height:clamp(600px,calc(100vh - 200px),820px)}
+ .hero-ph>picture img{object-position:70% 62%}
+ .hero-cap{top:auto;bottom:0;font-size:16px;padding:20px 32px}
+ .hero{margin-bottom:72px}
+ .hero-box{position:absolute;left:0;bottom:-72px;margin:0;width:min(500px,38vw);padding:40px 44px 40px}
+ .hero h1{font-size:clamp(30px,2.6vw,38px)}
+ .hero-lead{font-size:15.5px}
+ .hero-sub{font-size:15px}
+ .hero .btn{max-width:none}
+ .pts{position:absolute;left:min(500px,38vw);bottom:0;transform:translateY(100%);padding:20px 0 0 40px}
+ .hero .btn{padding:12px 52px 12px 32px;letter-spacing:.08em;font-size:17px}
+}
+
+/* ② お悩み */
+.worry-list{margin-top:32px;border-top:1px solid var(--line)}
+.worry-list li{display:grid;grid-template-columns:22px minmax(0,1fr);padding:18px 0;border-bottom:1px solid var(--line);font:600 17.5px/1.7 var(--serif);color:var(--ink)}
+.worry-list li::before{content:"";width:10px;height:1px;background:var(--blue);margin-top:.9em}
+.worry-ph{margin-top:28px}
+@media(min-width:900px){.worry-ph{margin-top:40px}.worry-ph img{aspect-ratio:4/3}}
+.worry-ph img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.worry-end{margin-top:28px;font:700 19px/1.8 var(--serif);color:var(--ink)}
+@media(min-width:900px){
+ .worry .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:80px;align-items:start}
+ .worry-list{margin-top:0}
+ .worry-list li{font-size:19px;padding:22px 0}
+ .worry .cta{text-align:left}.worry .cta .btn{margin:0}
+}
+
+/* アイコン */
+.ic{width:40px;height:40px;fill:none;stroke:var(--blue);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* ③ ご相談の流れ（図解） */
+.flow{background:var(--gray)}
+.flow-steps{display:grid;gap:12px;counter-reset:st}
+.flow-steps li{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:center;background:#fff;padding:20px 20px}
+.flow-steps li:not(:last-child)::after{content:"";position:absolute;left:46px;bottom:-9px;width:12px;height:12px;background:#fff;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transform:rotate(45deg);z-index:1}
+.flow-steps .ic{width:48px;height:48px;margin:0 auto}
+.flow-steps .no{display:block;font:400 15px/1 var(--en);color:var(--blue);letter-spacing:.1em}
+.flow-steps h3{margin-top:4px;font:700 18px/1.5 var(--serif);color:var(--ink)}
+.flow-steps p{margin-top:2px;font-size:14.5px;line-height:1.75;color:var(--sub)}
+.terms{display:grid;margin-top:28px;border-top:1px solid var(--ink)}
+.terms div{display:grid;grid-template-columns:6.5em minmax(0,1fr);padding:14px 0;border-bottom:1px solid var(--line)}
+.terms dt{color:var(--sub)}.terms dd{font-weight:600;color:var(--ink)}
+.prom{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:40px;background:var(--line);border:1px solid var(--line)}
+.prom li{display:flex;flex-direction:column;align-items:center;gap:10px;background:#fff;padding:22px 2px;text-align:center;font:600 12.5px/1.6 var(--serif);color:var(--ink);letter-spacing:.02em}
+.prom .ic{width:36px;height:36px}
+@media(min-width:900px){
+ .flow-steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+ .flow-steps li{grid-template-columns:1fr;text-align:center;padding:36px 24px 32px;align-content:start}
+ .flow-steps li:not(:last-child)::after{left:auto;right:-19px;top:50%;bottom:auto;margin-top:-7px;border-bottom:0;border-top:1px solid var(--line);background:none;width:12px;height:12px}
+ .flow-steps .ic{width:56px;height:56px;margin-bottom:8px}
+ .flow-steps h3{font-size:19px}
+ .terms{grid-template-columns:1fr 1fr;margin-top:40px}
+ .terms div+div{padding-left:32px;border-left:1px solid var(--line)}
+ .prom{max-width:900px;margin:48px auto 0}
+ .prom li{flex-direction:row;justify-content:center;gap:14px;padding:26px 16px;font-size:16px}
+}
+
+/* ④ できること（アイコン） */
+.sup-lead{max-width:680px;margin:0 auto;text-align:center}
+.sup-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin-top:40px;background:var(--line);border:1px solid var(--line)}
+.sup-grid li{background:#fff;padding:28px 12px 26px;text-align:center}
+.sup-grid .ic{width:52px;height:52px;margin:0 auto}
+.sup-grid h3{margin-top:12px;font:600 20px/1.3 var(--serif);color:var(--ink);letter-spacing:.2em;text-indent:.2em}
+.sup-grid p{margin-top:8px;font-size:14px;line-height:1.7;color:var(--sub)}
+.sup-stmt{max-width:680px;margin:48px auto 0;padding-top:40px;border-top:1px solid var(--line);text-align:center}
+.sup-stmt h3{font:700 clamp(20px,5vw,26px)/1.75 var(--serif);color:var(--ink)}
+.sup-stmt p{margin-top:12px}
+@media(min-width:900px){.sup-grid{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:56px}.sup-grid li{padding:44px 20px 40px}.sup-grid p{font-size:15px}}
+
+/* ⑤ 実績と声（写真なし） */
+.case{background:#fff}
+.case blockquote{background:var(--gray)!important}
+.staff{background:var(--gray)}
+.case-in{display:grid;gap:40px}
+.case-meta{font-size:14px;color:var(--sub);letter-spacing:.06em}
+.case h3{margin-top:4px;font:700 clamp(21px,5.2vw,26px)/1.7 var(--serif);color:var(--ink)}
+.case-tx p:last-child{margin-top:14px}
+.case blockquote{background:#fff;padding:28px 24px;border-left:3px solid var(--blue);font:600 17px/2 var(--serif);color:var(--ink)}
+.case cite{display:block;margin-top:12px;font:400 13px/1.6 var(--serif);font-style:normal;color:var(--sub)}
+@media(min-width:900px){.case-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}.case blockquote{padding:40px;font-size:18px}}
+
+/* ⑥ 相談員 */
+.profs{display:grid;gap:56px}
+.card{position:relative;overflow:hidden}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.card figcaption{position:absolute;left:0;right:0;bottom:0;padding:80px 22px 20px;background:linear-gradient(to top,rgba(5,23,63,.78),rgba(5,23,63,0));color:#fff}
+.card .role{display:block;font-size:13px;letter-spacing:.06em}
+.card .name{display:block;margin-top:4px;font:600 26px/1.3 var(--serif);letter-spacing:.14em}
+.kana{display:block;margin-top:14px;font-size:13px;color:var(--sub);letter-spacing:.1em}
+.years{display:flex;align-items:baseline;gap:10px;margin-top:8px;padding-bottom:12px;border-bottom:1px solid var(--line);color:var(--ink)}
+.years small{font-size:14px}
+.years b{font:400 50px/1 var(--en)}
+.years span{font:600 18px/1 var(--serif)}
+.prof dl{display:grid;grid-template-columns:4.5em minmax(0,1fr);border-bottom:1px solid var(--line)}
+.prof dt,.prof dd{padding:12px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.8}
+.prof dt{color:var(--sub)}
+.prof dl>:nth-child(-n+2){border-top:0}
+.msg{margin-top:4px;border-bottom:1px solid var(--line)}
+.msg summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:14px 0;font:600 15px/1.6 var(--serif);color:var(--blue)}
+.msg summary::-webkit-details-marker{display:none}
+.msg summary::after{content:"";width:8px;height:8px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg);margin-right:4px;transition:transform .2s}
+.msg[open] summary::after{transform:rotate(-135deg)}
+.msg p{padding-bottom:18px;font-size:15px}
+@media(min-width:900px){.profs{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px;max-width:960px;margin:0 auto}}
+
+/* ⑨ よくある質問 */
+.faq{background:#fff}
+.qa{border:1px solid var(--line)}
+.form{background:var(--gray)}
+.fbox{background:#fff}
+.qa{display:grid;gap:1px;background:var(--line);max-width:880px;margin:0 auto}
+.qa details{background:#fff}
+.qa summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:30px minmax(0,1fr) 16px;gap:10px;align-items:start;padding:22px;font:600 17px/1.7 var(--serif);color:var(--ink)}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::before{content:"Q";font:400 26px/1 var(--en);color:var(--blue);padding-top:2px}
+.qa summary::after{content:"";width:9px;height:9px;margin-top:9px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);transform:rotate(45deg);transition:transform .2s}
+.qa details[open] summary::after{transform:rotate(-135deg);margin-top:14px}
+.qa .a{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:0 22px 24px;font-size:15.5px}
+.qa .a::before{content:"A";font:400 26px/1 var(--en);color:var(--sub);padding-top:2px}
+
+/* ⑩ フォーム */
+.form .h2{text-align:center}
+.form-desc{margin-top:10px;text-align:center}
+.fgrid{display:grid;gap:32px;margin-top:48px}
+.tel-by{display:flex;gap:16px;align-items:center;padding:20px;background:var(--gray)}
+.tel-by p{font-size:15px;line-height:1.8}
+.tel-by b{display:block;font:600 17px/1.5 var(--serif);color:var(--ink);letter-spacing:.1em}
+.fbox{border:1px solid var(--line);padding:28px 20px}
+.fld{margin-bottom:26px}
+.fld>label{display:flex;align-items:center;gap:10px;font:600 16px/1.5 var(--serif);color:var(--ink);margin-bottom:8px}
+.req,.opt{font:500 12px/1.6 var(--sans);padding:1px 8px;letter-spacing:.06em;white-space:nowrap;flex:none}
+.req{background:var(--blue);color:#fff}.opt{border:1px solid var(--line);color:var(--sub)}
+input[type=text],input[type=tel],select,textarea{width:100%;font:400 17px/1.5 var(--sans);color:var(--ink);background:#fff;border:1px solid #b9c1cc;border-radius:0;padding:14px;min-height:56px;appearance:none;-webkit-appearance:none}
+input:focus,select:focus,textarea:focus{border-color:var(--blue)}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:44px}
+textarea{min-height:120px;resize:vertical}
+::placeholder{color:#9aa3ae}
+.hint{margin-top:6px;font:400 13.5px/1.7 var(--sans);color:var(--sub)}
+.err{display:none;margin-top:6px;font:500 14px/1.6 var(--sans);color:#b3261e}
+.fld.bad .err{display:block}.fld.bad input{border-color:#b3261e;background:#fdf4f3}
+.agree{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;cursor:pointer;font:400 16px/1.7 var(--serif)}
+.agree-h{display:flex;align-items:center;gap:10px;margin-bottom:10px;font:600 16px/1.5 var(--serif);color:var(--ink)}
+.agree input{width:24px;height:24px;margin:0;accent-color:var(--blue);flex:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fbox .btn{max-width:none;margin-top:8px}
+.no-sales{margin-top:14px;text-align:center;font-size:14px;line-height:1.8;color:var(--sub)}
+.thanks{display:none}
+.thanks h3{font:700 22px/1.6 var(--serif);color:var(--ink);margin-bottom:14px}
+.sent .thanks{display:block}.sent form{display:none}
+.fgrid{max-width:760px;margin-left:auto;margin-right:auto}
+@media(min-width:900px){.fbox{padding:44px 48px}}
+
+/* ⑪ フッター */
+.ft{position:relative;color:#fff;overflow:hidden}
+.ft>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ft::before{content:"";position:absolute;inset:0;background:rgba(5,23,63,.85);z-index:1}
+.ft .wrap{position:relative;z-index:2;padding-top:64px;padding-bottom:56px}
+.ft .name{font:600 20px/1.4 var(--serif);letter-spacing:.12em}
+.ft dl{display:grid;grid-template-columns:7em minmax(0,1fr);gap:4px 12px;margin-top:22px;font-size:14px;line-height:1.9}
+.ft dt{color:#aeb9c8}
+.ft-links{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:20px;font-size:14px}
+.ft-bottom{margin:0;background:var(--dark);color:#aeb9c8;text-align:center;font-size:12px;padding:22px 0 calc(96px + env(safe-area-inset-bottom))}
+@media(min-width:900px){.ft-bottom{padding-bottom:22px}.ft .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end}.ft dl{margin-top:0}}
+
+
+/* 相談すると、わかること */
+.merit{display:grid;border-top:1px solid var(--line)}
+.merit li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;padding:22px 0;border-bottom:1px solid var(--line)}
+.mn{font:400 30px/1.1 var(--en);color:var(--blue)}
+.merit h3{font:700 18.5px/1.6 var(--serif);color:var(--ink)}
+.merit p{margin-top:4px;font-size:15px;line-height:1.85}
+.sup-sub{margin-top:44px;text-align:center;font:600 15px/1.6 var(--serif);color:var(--ink);letter-spacing:.12em}
+.sup-sub+.sup-grid{margin-top:16px}
+@media(min-width:900px){.merit{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;border-top:0}.merit li{grid-template-columns:1fr;gap:8px;border-top:1px solid var(--ink);border-bottom:0;padding:24px 0 0}.mn{font-size:36px}.sup-sub{margin-top:64px}}
+
+/* トップのワイプ（新しい画像の差し替え後に使う） */
+.hero-wipe{position:absolute;right:14px;top:44px;z-index:3;display:flex;flex-direction:column;align-items:center;gap:4px}
+.hero-wipe img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 4px 16px rgba(5,23,63,.25)}
+.hero-wipe span{background:#fff;padding:1px 10px;font:600 12px/1.6 var(--serif);color:var(--ink);letter-spacing:.1em}
+@media(min-width:900px){.hero-wipe{right:56px;top:auto;bottom:96px;gap:8px}.hero-wipe img{width:150px;height:150px;border-width:4px}.hero-wipe span{font-size:14px;padding:2px 14px}}
+
+/* 改行：最後の1〜2文字だけが次の行に落ちないように */
+.kp{word-break:keep-all;overflow-wrap:anywhere}
+.tl{white-space:nowrap}
+h1,h2,h3,summary,.h2{line-break:strict}
+h1,h2,h3,.h2{text-wrap:balance}
+@media(max-width:899px){#hero-cta{display:none}}
+
+/* 下部固定ボタン（スマホ） */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -1px 0 var(--line);transform:translateY(110%);transition:transform .3s}
+.sticky .btn{max-width:none;min-height:56px}
+.sticky.on{transform:none}
+@media(min-width:900px){.sticky{display:none}}
+
+/* 動き：控えめなフェードのみ */
+.fade{opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform .9s ease}
+.fade.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{opacity:1;transform:none;transition:none}.sticky{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z M15 3v3h3 M9 11h6 M9 15h6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-talk" viewBox="0 0 24 24"><path d="M3 4h12v8H8l-4 3v-3H3z M15 8h6v8h-1.5v3l-4-3H11v-2"/></symbol>
+  <symbol id="i-plan" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5z M15 3v4h4 M8 11h8 M8 15h8 M8 18h5"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7.5l9-4 9 4v9l-9 4-9-4z M3 7.5l9 4 9-4 M12 11.5v9 M7.5 5.5l9 4"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8.5-8.5 M16 7l2.5 2.5 M13.5 9.5l2 2"/></symbol>
+  <symbol id="i-house" viewBox="0 0 24 24"><path d="M2.5 11.5l7.5-6.5 7.5 6.5 M5 9.5V20h10V9.5 M8.5 20v-5h3v5 M17 14.5h5 M19.5 12l2.5 2.5-2.5 2.5"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16 M8 20h8 M5 7h14 M5 7l-3 6.5h6z M19 7l-3 6.5h6z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+</svg>
+
+<header class="hd">
+  <a class="logo" href="#top">実家と空き家の相談室</a>
+  <nav class="nav" aria-label="ページ内">
+    <a href="#support">相談でわかること</a>
+    <a href="#flow">ご相談の流れ</a>
+    <a href="#case">実績</a>
+    <a href="#staff">相談員の紹介</a>
+    <a href="#faq">よくある質問</a>
+  </nav>
+  <a class="hd-cta" href="#form">無料相談<span class="xs-hide">はこちら</span></a>
+</header>
+
+<main id="top">
+
+<!-- ① 最初の画面 -->
+<section class="hero">
+  <figure class="hero-ph">
+    <picture>
+      <source media="(min-width: 900px)" srcset="img/hero-pc.jpg" width="1920" height="1280">
+      <img src="img/hero-sp.jpg" alt="住宅街に建つ、古い木造2階建ての実家" width="1000" height="797" fetchpriority="high">
+    </picture>
+    <span class="hero-wipe"><img src="img/hasebe-face.jpg" alt="相談員" width="320" height="320"><span>相談員</span></span>
+    <figcaption class="hero-cap">空き家相談士・相続診断士・宅地建物取引士が対応します</figcaption>
+  </figure>
+  <div class="hero-box">
+    <p class="eyebrow">神奈川県の実家・空き家</p>
+    <p class="hero-lead">売るか、貸すか、残すか。<br><span class="nw">まだ何も決めていなくて大丈夫です。</span></p>
+    <h1><span class="nw">決める前に、</span><span class="nw">話せる相手です。</span></h1>
+    <p class="hero-sub"><span class="nw">片付け・管理・売却・相続まで、</span><span class="nw">実家と空き家のことを</span><span class="nw">まとめて相談できます。</span></p>
+    <a class="btn wh" id="hero-cta" href="#form">まずは無料で相談してみる</a>
+  </div>
+  <ul class="pts">
+    <li>相談は無料（20分）</li>
+    <li>荷物はそのままで大丈夫</li>
+    <li>遠方でも電話で相談できます</li>
+  </ul>
+</section>
+
+<!-- ② お悩み -->
+<section class="sec worry">
+  <div class="wrap">
+    <div class="fade">
+      <div class="sl"><span class="en">Concerns</span><i></i><span class="ja">こんなお悩み</span></div>
+      <h2 class="h2"><span class="nw">こんなこと、</span><span class="nw">ひとりで</span><span class="nw">抱えていませんか</span></h2>
+      <figure class="worry-ph"><img src="img/room.jpg" alt="実家の和室。ちゃぶ台の上に古いアルバムと封筒、眼鏡が置かれている" width="1400" height="933" loading="lazy"></figure>
+    </div>
+    <div>
+      <ul class="worry-list">
+        <li>親の家の荷物が多すぎて、片付けられない</li>
+        <li>遠くに住んでいて、実家に通えない</li>
+        <li>不動産会社に相談したら、断られた</li>
+        <li>売るか残すか、家族の中で決められない</li>
+        <li>そもそも何から始めればいいか分からない</li>
+      </ul>
+      <p class="worry-end fade">ひとつでも当てはまれば、<span class="nw">そのままの状態でご相談ください。</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ④ 相談すると、わかること -->
+<section class="sec support" id="support">
+  <div class="wrap">
+    <h2 class="st fade"><span class="en">Merit</span><span class="ja">相談すると、わかること</span></h2>
+    <ol class="merit fade">
+      <li><span class="mn">01</span><div><h3>何から始めればいいか</h3><p>今の状況を一緒に整理して、<span class="nw">最初の一歩がはっきりします。</span></p></div></li>
+      <li><span class="mn">02</span><div><h3>どんな進め方があるか</h3><p>片付け・管理・売却・活用。<span class="nw">それぞれの進め方を比べられます。</span></p></div></li>
+      <li><span class="mn">03</span><div><h3>誰に頼めばいいか</h3><p>物件によって、得意な業者は違います。<span class="nw">その家に合った専門の業者を</span><span class="nw">おつなぎします。</span></p></div></li>
+    </ol>
+    <p class="sup-sub">選べる進め方</p>
+    <ul class="sup-grid fade">
+      <li><svg class="ic" aria-hidden="true"><use href="#i-box"/></svg><h3>片付け</h3><p>残す物・処分する物を一緒に決める</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><h3>管理</h3><p>空き家の見回りや手入れの相談</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-house"/></svg><h3>売却</h3><p>提携の不動産会社と進め方を考える</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg><h3>活用</h3><p>貸す・残すを含めて比べる</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ③ ご相談の流れ（早めに見せる） -->
+<section class="sec flow" id="flow">
+  <div class="wrap">
+    <h2 class="st fade"><span class="en">Flow</span><span class="ja">ご相談の流れ</span></h2>
+    <ol class="flow-steps fade">
+      <li><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><div><span class="no">STEP 1</span><h3>お申し込み</h3><p>下のフォームから、1分ほどで送れます。</p></div></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><div><span class="no">STEP 2</span><h3>担当からお電話</h3><p>ご希望の時間帯にお電話します。</p></div></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-talk"/></svg><div><span class="no">STEP 3</span><h3>無料相談（20分）</h3><p>電話かオンラインで、今の状況を整理します。</p></div></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-plan"/></svg><div><span class="no">STEP 4</span><h3>進め方のご提案</h3><p>片付け・管理・売却・活用から、合う進め方をご提案します。</p></div></li>
+    </ol>
+    <dl class="terms">
+      <div><dt>費用</dt><dd>最初のご相談20分は無料</dd></div>
+      <div><dt>対応エリア</dt><dd>神奈川県内の物件</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ⑤ 相談員の実績と声（確定分のみ。【確認中】は確認が取れ次第追加） -->
+<section class="sec case" id="case">
+  <div class="wrap case-in">
+    <div class="case-tx fade">
+      <div class="sl"><span class="en">Case</span><i></i><span class="ja">相談員の実績</span></div>
+      <p class="case-meta">横浜市港南区・Tさん（60代）</p>
+      <h3>他社で断られた家</h3>
+      <p>築50年で、前の道が車1台通るのがやっとの家。2社に断られてからのご相談でした。役所や関係各所で調査をし、パートナーの専門業者と協議を重ねた結果、解決策を見つけ出し、買取りに至りました。</p>
+    </div>
+    <div class="fade">
+      <div class="sl"><span class="en">Voice</span><i></i><span class="ja">相談された方の声</span></div>
+      <blockquote>「何も決まっていないけど、話だけ聞いてもらいたかった。その時は本当に話だけ聞いてもらって、1年後にもう一度相談して売却しました。」<cite>相談員の過去案件より</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ⑥ 相談員の紹介 -->
+<section class="sec staff" id="staff">
+  <div class="wrap">
+    <h2 class="st fade"><span class="en">Staff</span><span class="ja">相談員の紹介</span></h2>
+    <div class="profs">
+      <article class="prof fade">
+        <figure class="card">
+          <img src="img/kawato.jpg" alt="相談員・代表の川戸雄一郎" width="900" height="1200" loading="lazy">
+          <figcaption><span class="role">相談員・代表</span><span class="name">川戸 雄一郎</span></figcaption>
+        </figure>
+        <span class="kana">かわと ゆういちろう</span>
+        <p class="years"><small>不動産業界</small><b>20</b><span>年</span></p>
+        <dl>
+          <dt>資格</dt><dd>宅地建物取引士／空き家相談士／相続診断士／賃貸住宅メンテナンス主任者</dd>
+          <dt>エリア</dt><dd>茅ヶ崎・藤沢・鎌倉・横浜・川崎ほか</dd>
+        </dl>
+        <details class="msg"><summary>川戸からのメッセージ</summary><p>「専門用語を並べられても混乱してしまうから、説明の仕方が分かりやすく助かった」と言っていただくことが多いです。お話をしっかり聞いたうえで、色々な角度から質問します。ご本人が関係ないと思っていることが、実は解決につながることが多いからです。</p></details>
+      </article>
+      <article class="prof fade">
+        <figure class="card">
+          <img src="img/hasebe.jpg" alt="相談員の長谷部和幸" width="900" height="1200" loading="lazy">
+          <figcaption><span class="role">相談員</span><span class="name">長谷部 和幸</span></figcaption>
+        </figure>
+        <span class="kana">はせべ かずゆき</span>
+        <p class="years"><small>不動産業界</small><b>10</b><span>年</span></p>
+        <dl>
+          <dt>資格</dt><dd>宅地建物取引士</dd>
+          <dt>エリア</dt><dd>横浜・藤沢・川崎・茅ヶ崎・鎌倉ほか</dd>
+        </dl>
+        <details class="msg"><summary>長谷部からのメッセージ</summary><p>「丁寧で話しやすい」「親身になって対応してくれる」と言っていただくことが多いです。不安やお困りごとを一つひとつ整理して、安心して次の一歩を踏み出せるようにお手伝いします。</p></details>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ⑨ よくある質問（【確認中】の相続手続きのQは非掲載） -->
+<section class="sec faq" id="faq">
+  <div class="wrap">
+    <h2 class="st fade"><span class="en">Q&amp;A</span><span class="ja">よくある質問</span></h2>
+    <div class="qa">
+      <details><summary>遠方に住んでいても相談できますか？</summary><p class="a">できます。ご相談は電話やオンラインで進められます。現地の確認が必要なときは、こちらで伺います。</p></details>
+      <details><summary>売るつもりがなくても相談していいですか？</summary><p class="a">もちろんです。「まだ何も決めていない」という段階でのご相談がいちばん多いです。</p></details>
+      <details><summary>家族の同意がなくても相談できますか？</summary><p class="a">できます。ご家族に話す前に、まず状況を整理したいという方も多くいらっしゃいます。</p></details>
+      <details><summary>荷物が残ったままでも大丈夫ですか？</summary><p class="a">そのままで大丈夫です。片付けから一緒に考えます。</p></details>
+      <details><summary>費用はかかりますか？</summary><p class="a">最初のご相談（20分）は無料です。その先で費用がかかる場合は、必ず事前にお伝えします。</p></details>
+      <details><summary>神奈川県の近くの物件でも相談できますか？</summary><p class="a">近隣エリアであれば対応可能な場合もありますので、まずはご相談ください。</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ⑩ 申込みフォーム -->
+<section class="sec form" id="form">
+  <div class="wrap">
+    <h2 class="st fade"><span class="en">Contact</span><span class="ja">お申し込み</span></h2>
+    <h3 class="h2">20分の無料相談を申し込む</h3>
+    <p class="form-desc"><span class="nw">送信後、ご希望の時間帯に</span><span class="nw">担当者からお電話します。</span></p>
+    <div class="fgrid">
+      <div class="fbox" id="fbox">
+        <form id="f" novalidate>
+          <div class="fld" data-k="name">
+            <label for="name">お名前<span class="req">必須</span></label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="例：山田 花子">
+            <p class="err">お名前を入力してください</p>
+          </div>
+          <div class="fld" data-k="tel">
+            <label for="tel">電話番号<span class="req">必須</span></label>
+            <input type="tel" id="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="例：090-1234-5678">
+            <p class="err">電話番号を数字10〜11桁で入力してください</p>
+          </div>
+          <div class="fld">
+            <label for="addr">物件の住所<span class="opt">任意</span></label>
+            <input type="text" id="addr" name="addr" autocomplete="street-address" placeholder="例：神奈川県茅ヶ崎市東海岸南○-○">
+            <p class="hint">分かる範囲で大丈夫です。番地まで分かると、事前に土地の条件を調べてからお電話できます。</p>
+          </div>
+          <div class="fld">
+            <label for="worry">いま一番近いお悩み<span class="opt">任意</span></label>
+            <select id="worry" name="worry">
+              <option value="">選択してください</option>
+              <option>片付けや管理が負担</option>
+              <option>他で断られた・売れるか不安</option>
+              <option>売るか残すか迷っている</option>
+              <option>相続の手続きが分からない</option>
+              <option>その他</option>
+            </select>
+          </div>
+          <div class="fld">
+            <label for="time">お電話しやすい時間帯<span class="opt">任意</span></label>
+            <select id="time" name="time">
+              <option value="">選択してください</option>
+              <option>平日の午前</option>
+              <option>平日の午後</option>
+              <option>平日の夕方（17〜19時）</option>
+              <option>土日</option>
+            </select>
+          </div>
+          <div class="fld">
+            <label for="msg">ご相談内容<span class="opt">任意</span></label>
+            <textarea id="msg" name="msg" placeholder="気になっていることを、ひとことでも"></textarea>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label for="website">この欄は空欄のままにしてください</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="fld" data-k="agree">
+            <p class="agree-h">プライバシーポリシー<span class="req">必須</span></p>
+            <label class="agree"><input type="checkbox" id="agree" name="agree"><span><a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>に同意する</span></label>
+            <p class="err">プライバシーポリシーへの同意が必要です</p>
+          </div>
+          <button class="btn" type="submit" id="sbtn">この内容で申し込む</button>
+          <p class="no-sales"><span class="nw">営業のお電話を</span><span class="nw">何度もかけることはありません。</span></p>
+        </form>
+        <div class="thanks" role="status" aria-live="polite">
+          <h3>お申し込みありがとうございます。</h3>
+          <p>ご希望の時間帯にお電話します。<span class="nw">知らない番号からの着信になりますが、</span><span class="nw">どうぞお出になってください。</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ⑪ 運営者情報 -->
+<footer>
+  <div class="ft">
+    <img src="img/ft-bg.jpg" alt="" loading="lazy">
+    <div class="wrap">
+      <div>
+        <p class="name">実家と空き家の相談室</p>
+        <div class="ft-links"><a href="privacy.html">プライバシーポリシー</a><a href="#form">無料相談のお申し込み</a></div>
+      </div>
+      <dl>
+        <dt>名称</dt><dd>実家と空き家の相談室</dd>
+        <dt>運営</dt><dd>U3（代表 川戸 雄一郎）</dd>
+        <dt>対応エリア</dt><dd>神奈川県</dd>
+        <dt>お問い合わせ</dt><dd>このページのフォームから受け付けています</dd>
+      </dl>
+    </div>
+  </div>
+  <p class="ft-bottom">&copy; 実家と空き家の相談室</p>
+</footer>
+
+<script>
+// 日本語の改行を文節ごとにする（最後の1〜2文字だけが次の行に落ちるのを防ぐ）
+(() => {
+  const H = /[ぁ-んー]/, P = /[、。，．！？」』）)・／]/;
+  const isWord = c => /[一-龯々〆ヵヶァ-ヴーａ-ｚＡ-Ｚ０-９A-Za-z0-9「『（(]/.test(c);
+  const split = t => {
+    const out = []; let cur = '';
+    for (let i = 0; i < t.length; i++) {
+      const c = t[i], prev = t[i - 1];
+      if (cur && prev && (P.test(prev) && !P.test(c) || H.test(prev) && isWord(c) && !/[ぁ-ん]/.test(c))) {
+        // 「お電話」「ご相談」の お・ご は後ろの言葉につける
+        if (/[おご]/.test(prev) && cur.length > 1 && H.test(cur[cur.length - 2])) { out.push(cur.slice(0, -1)); cur = prev; }
+        else { out.push(cur); cur = ''; }
+      }
+      cur += c;
+    }
+    if (cur) out.push(cur);
+    // 2文字以下のかたまりは前につなげる
+    return out.reduce((a, x) => { if (a.length && x.replace(/[、。！？」）]/g, '').length <= 2) a[a.length - 1] += x; else a.push(x); return a; }, []);
+  };
+  const skip = 'SCRIPT,STYLE,SVG,TEXTAREA,OPTION,SELECT,INPUT,TITLE';
+  const tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode: n =>
+    !n.data.trim() || n.parentElement.closest(skip.split(',').map(x => x.toLowerCase()).join(',') + ',.hp') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const nodes = []; let n; while ((n = tw.nextNode())) nodes.push(n);
+  for (const node of nodes) {
+    const parts = split(node.data); if (parts.length < 2) continue;
+    const f = document.createDocumentFragment();
+    if (node.data.length <= 40) {
+      // 短い文：文節の切れ目でだけ改行する
+      const k = document.createElement('span'); k.className = 'kp';
+      parts.forEach((x, i) => { if (i) k.appendChild(document.createElement('wbr')); k.appendChild(document.createTextNode(x)); });
+      f.appendChild(k);
+    } else {
+      // 長い文：ふつうに流し、最後の文節だけはひとかたまりにする
+      let tail = ''; while (parts.length > 1 && tail.replace(/[、。！？」）]/g, '').length < 4) tail = parts.pop() + tail;
+      f.appendChild(document.createTextNode(parts.join('')));
+      const t = document.createElement('span'); t.className = 'tl'; t.textContent = tail; f.appendChild(t);
+    }
+    node.replaceWith(f);
+  }
+  document.documentElement.classList.add('phr');
+})();
+</script>
+<div class="sticky" id="sticky"><a class="btn" href="#form">まずは無料で相談してみる</a></div>
+
+<script>
+{
+  // フォームの送り先（Google Apps ScriptのウェブアプリURL）。デプロイ後にここへ貼る
+  const ENDPOINT = '';
+
+  // 下部固定ボタン：最初の画面のボタンかフォームが見えている間は隠す
+  const sticky = document.getElementById('sticky');
+  const seen = new Set();
+  const stickyIO = new IntersectionObserver(es => {
+    es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target));
+    sticky.classList.toggle('on', seen.size === 0);
+  });
+  stickyIO.observe(document.getElementById('form'));
+
+  // 控えめなフェードイン
+  const fadeIO = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); fadeIO.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.fade').forEach(n => fadeIO.observe(n));
+
+  // フォーム
+  const f = document.getElementById('f');
+  const box = document.getElementById('fbox');
+  const btn = document.getElementById('sbtn');
+  const el = n => f.elements.namedItem(n);
+  const setBad = (k, bad) => f.querySelector(`[data-k="${k}"]`).classList.toggle('bad', bad);
+  const digits = s => s.replace(/[０-９]/g, c => String.fromCharCode(c.charCodeAt(0) - 65248)).replace(/\D/g, '');
+
+  f.addEventListener('input', e => { const fld = e.target.closest('.fld'); if (fld) fld.classList.remove('bad'); });
+
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    const name = el('name').value.trim();
+    const okName = name.length > 0;
+    const okTel = /^0\d{9,10}$/.test(digits(el('tel').value));
+    const okAgree = el('agree').checked;
+    setBad('name', !okName); setBad('tel', !okTel); setBad('agree', !okAgree);
+    if (!okName || !okTel || !okAgree) { f.querySelector('.bad input')?.focus(); return; }
+    if (el('website').value) { box.classList.add('sent'); return; } // ハニーポットに入力あり＝ボットとみなし送信しない
+    const data = { name, tel: el('tel').value.trim(), addr: el('addr').value.trim(), worry: el('worry').value, time: el('time').value, msg: el('msg').value.trim(), source: 'HP' };
+    btn.disabled = true; btn.textContent = '送信しています…';
+    try {
+      if (ENDPOINT) {
+        await fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) });
+      }
+      box.classList.add('sent');
+      box.scrollIntoView({ block: 'center' });
+    } catch (err) {
+      btn.disabled = false; btn.textContent = 'この内容で申し込む';
+      let p = f.querySelector('.send-err');
+      if (!p) { p = document.createElement('p'); p.className = 'err send-err'; p.style.display = 'block'; p.style.textAlign = 'center'; f.appendChild(p); }
+      p.textContent = '送信できませんでした。通信環境をご確認のうえ、もう一度お試しください。';
+    }
+  });
+}
+</script>
+</body>
+</html>
